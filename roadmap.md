@@ -1,7 +1,7 @@
 Brainstorm of things to do:
 
 * better backup management
- * use rdiff-backup and backupninja?
+ * use rdiff-backup and backupninja? (~ INFRA-18)
  * semi-related: INFRA-93 (www-prod backups)
  * monitoring of backups with Nagios
 * migrate from Puppet to Ansible
