@@ -1,6 +1,8 @@
 Brainstorm of things to do:
 
-* better backup management (semi-related: INFRA-93)
+* better backup management
+ * use rdiff-backup and backupninja?
+ * semi-related: INFRA-93 (www-prod backups)
  * monitoring of backups with Nagios
 * migrate from Puppet to Ansible
 * limit access to www-prod, deploy only through 'git pull', provide sftp-only access to /files
